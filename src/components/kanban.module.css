@@ -1,0 +1,7 @@
+.board {
+    display: flex;
+    gap: 1.5rem;
+    height: 100%;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+}
